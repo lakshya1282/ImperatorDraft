@@ -1,0 +1,339 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Imperator Bow Company | Handcrafted Luxury</title>
+    <meta name="description" content="Discover the finest handcrafted bows in Texas. Imperator Bow Company - Where tradition meets precision.">
+    
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;500&family=Pinyon+Script&display=swap" rel="stylesheet">
+    
+    <!-- Styles -->
+    <link rel="stylesheet" href="style.css">
+    
+    <!-- GSAP -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/ScrollTrigger.min.js"></script>
+</head>
+<body>
+    <header class="navbar">
+        <nav class="nav-links nav-left">
+            <a href="#collection" class="nav-item">THE COLLECTION</a>
+            <a href="#craft" class="nav-item">THE CRAFT</a>
+        </nav>
+        
+        <div class="logo">
+            <h1 class="logo-text">IMPERATOR</h1>
+            <span class="logo-sub">BOW COMPANY</span>
+        </div>
+        
+        <nav class="nav-links nav-right">
+            <a href="#gallery" class="nav-item">GALLERY</a>
+            <a href="#investment" class="nav-item">INVESTMENT</a>
+        </nav>
+    </header>
+
+    <main>
+        <section class="hero-fullscreen" id="hero">
+            <div class="hero-bg" style="background-image: url('assets/lux_bow_bg_169.png');"></div>
+            
+            <div class="container hero-content">
+                <div class="eyebrow-container">
+                    <span class="eyebrow">Handcrafted in Texas</span>
+                    <div class="divider"></div>
+                </div>
+                
+                <h2 class="hero-title cursive-font">
+                    You don't hunt <span>for meat.</span><br>
+                    You hunt for <span class="accent">the story.</span>
+                </h2>
+                
+                <p class="hero-description montserrat">
+                    Most bows get forgotten in the truck.<br>
+                    The Imperator gets handed down.
+                </p>
+                
+                <div class="hero-actions">
+                    <a href="#build" class="cta-button">
+                        <span>BUILD YOUR HEIRLOOM</span>
+                    </a>
+                    
+                    <div class="trust-badge">
+                        <div class="stars">★★★★★</div>
+                        <p class="cursive-quote">"A true masterpiece."</p>
+                        <span class="montserrat">Rated 5.0 by 500+ Hunters</span>
+                    </div>
+                </div>
+                
+                <ul class="hero-features montserrat">
+                    <li>40% Deposit to Start</li>
+                    <li>Free US Shipping</li>
+                    <li>Texas-Made, Lifetime Backed</li>
+                </ul>
+            </div>
+        </section>
+
+        <section class="showcase-section" id="anatomy">
+            <!-- Pinned Content Wrapper -->
+            <div class="showcase-pin-wrapper">
+                
+                <div class="showcase-visual-container">
+                    <img src="assets/bow_anatomy.png" class="showcase-bow-img" alt="Imperator Bow Anatomy">
+                </div>
+
+                <div class="showcase-text-container">
+                    <!-- Intro Title -->
+                    <div class="showcase-text-block" id="showcase-intro" style="top: 50%; left: 10%; transform: translateY(-50%);">
+                        <span class="eyebrow" style="color: var(--accent-color);">FINALIZED PRECISION</span>
+                        <h2 class="intro-heading">Nothing is<br>Accidental.</h2>
+                        <p class="montserrat" style="max-width: 400px; color: var(--muted-color); font-size: 1.1rem; line-height: 1.8;">
+                            Every component chosen with intent. Every detail engineered for a legacy that lasts generations.
+                        </p>
+                    </div>
+
+                    <!-- Marker 1: The Nock -->
+                    <div class="showcase-info-block" id="showcase-nock" style="top: 50%; right: 10%; transform: translateY(-50%);">
+                        <div class="pointer-container">
+                            <svg class="pointer-svg" viewBox="0 0 150 2" preserveAspectRatio="none">
+                                <line x1="0" y1="1" x2="150" y2="1" stroke="var(--accent-color)" stroke-width="2" class="anim-line" />
+                            </svg>
+                        </div>
+                        <div class="info-content">
+                            <h3 class="cursive-font accent">The Nock</h3>
+                            <p class="montserrat"><strong>The Critical Link.</strong> The precision anchor point locking the arrow to the string, ensuring flawless departure alignment and consistent flight geometry.</p>
+                        </div>
+                    </div>
+
+                    <!-- Marker 2: The Limbs -->
+                    <div class="showcase-info-block" id="showcase-limbs" style="top: 50%; right: 10%; transform: translateY(-50%);">
+                        <div class="pointer-container">
+                            <svg class="pointer-svg" viewBox="0 0 150 2" preserveAspectRatio="none">
+                                <line x1="0" y1="1" x2="150" y2="1" stroke="var(--accent-color)" stroke-width="2" class="anim-line" />
+                            </svg>
+                        </div>
+                        <div class="info-content">
+                            <h3 class="cursive-font accent">The Limbs</h3>
+                            <p class="montserrat"><strong>The Engine.</strong> Laminated hardwoods and high-stress fiberglass securely store energy, delivering a violently smooth draw curve with zero power bleed.</p>
+                        </div>
+                    </div>
+
+                    <!-- Marker 3: The Rest -->
+                    <div class="showcase-info-block" id="showcase-rest" style="top: 50%; right: 10%; transform: translateY(-50%);">
+                        <div class="pointer-container">
+                            <svg class="pointer-svg" viewBox="0 0 150 2" preserveAspectRatio="none">
+                                <line x1="0" y1="1" x2="150" y2="1" stroke="var(--accent-color)" stroke-width="2" class="anim-line" />
+                            </svg>
+                        </div>
+                        <div class="info-content">
+                            <h3 class="cursive-font accent">Arrow Rest</h3>
+                            <p class="montserrat"><strong>The Launch Pad.</strong> A near-silent containment system that annihilates lateral play during your draw, granting ultimate stability for split-second hunting shots.</p>
+                        </div>
+                    </div>
+
+                    <!-- Marker 4: The Riser -->
+                    <div class="showcase-info-block" id="showcase-riser" style="top: 50%; right: 10%; transform: translateY(-50%);">
+                        <div class="pointer-container">
+                            <svg class="pointer-svg" viewBox="0 0 150 2" preserveAspectRatio="none">
+                                <line x1="0" y1="1" x2="150" y2="1" stroke="var(--accent-color)" stroke-width="2" class="anim-line" />
+                            </svg>
+                        </div>
+                        <div class="info-content">
+                            <h3 class="cursive-font accent">The Riser</h3>
+                            <p class="montserrat"><strong>The Control Hub.</strong> Hand-carved from figured walnut for supreme strength. Houses an ergonomic grip for perfect, repeatable hand placement while deadening vibration.</p>
+                        </div>
+                    </div>
+
+                    <!-- Marker 5: The String -->
+                    <div class="showcase-info-block" id="showcase-string" style="top: 50%; right: 10%; transform: translateY(-50%);">
+                        <div class="pointer-container">
+                            <svg class="pointer-svg" viewBox="0 0 150 2" preserveAspectRatio="none">
+                                <line x1="0" y1="1" x2="150" y2="1" stroke="var(--accent-color)" stroke-width="2" class="anim-line" />
+                            </svg>
+                        </div>
+                        <div class="info-content">
+                            <h3 class="cursive-font accent">The String</h3>
+                            <p class="montserrat"><strong>The Lifeline.</strong> Spun from zero-creep Dyneema fiber. Maximizes arrow velocity by eliminating stretch, converting raw tension fully into forward momentum.</p>
+                        </div>
+                    </div>
+
+                    <!-- Outro Title -->
+                    <div class="showcase-text-block" id="showcase-outro" style="top: 15%; right: 8%; text-align: right; opacity: 0;">
+                        <span class="eyebrow" style="color: var(--accent-color); font-size: 1.1rem; letter-spacing: 5px;">SYSTEM SYNERGY</span>
+                        <p class="montserrat" style="max-width: 450px; color: var(--text-color); font-size: 1.8rem; line-height: 1.6; font-style: italic; font-weight: 300; margin-top: 2rem;">
+                            &ldquo;Every piece operating in flawless unison.<br><br>A controlled, repeatable, high-efficiency weapon.&rdquo;
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Wood Heritage Monolithic Expansion Section -->
+        <section class="monolith-section">
+            <div class="monolith-pin-wrapper">
+                
+                <!-- The Background that expands -->
+                <div class="monolith-expander">
+                    <img src="luxury_wood_macro.png" alt="Exotic polished wood grain" class="monolith-bg-img" />
+                    <div class="monolith-overlay"></div>
+                </div>
+
+                <!-- The Content Overlay -->
+                <div class="monolith-content-layer">
+                    
+                    <!-- Phase 1: Intro Text -->
+                    <div class="monolith-intro-text">
+                        <span class="eyebrow" style="letter-spacing: 5px; color: var(--accent-color);">THE IMPERATOR DIFFERENCE</span>
+                        <h2 class="monolith-heading text-reveal-1">We Don't Sell You a Bow.</h2>
+                        <h2 class="monolith-heading text-reveal-2" style="color: var(--accent-color);">We sell you the wood.</h2>
+                    </div>
+                    
+                    <!-- Phase 2: Feature Cards -->
+                    <!-- Phase 3: Text Reveals (Right Side) -->
+                    <div class="monolith-text-right">
+                        <!-- Feature 1 -->
+                        <div class="editorial-feature-item feat-card">
+                            <span class="feature-index-bg">01</span>
+                            <h3 class="cursive-font accent">Exotic Hardwoods</h3>
+                            <p class="montserrat">
+                                Sourced globally for absolute strength and captivating beauty. 
+                                Featuring elite materials meticulously hand-selected: Spalted Tamarind, Kingwood, and Osage Orange.
+                            </p>
+                        </div>
+
+                        <!-- Feature 2 -->
+                        <div class="editorial-feature-item feat-card">
+                            <span class="feature-index-bg">02</span>
+                            <h3 class="cursive-font accent">Unbreakable Cores</h3>
+                            <p class="montserrat">
+                                Reinforced from the inside out. 
+                                Featuring a precision-cut FR-4 I-beam core embedded seamlessly to provide unyielding mechanical stability and terrifying strength.
+                            </p>
+                        </div>
+
+                        <!-- Feature 3 -->
+                        <div class="editorial-feature-item feat-card">
+                            <span class="feature-index-bg">03</span>
+                            <h3 class="cursive-font accent">Krystal Finish</h3>
+                            <p class="montserrat">
+                                Heat-cured and eternally protected. 
+                                Wrapped in an ML Campbell Krystal finish to unleash an unmatched environmental resistance while amplifying the wood's natural fiery grain.
+                            </p>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+        <!-- =============================================
+             IMPERIAL CODEX — THE COLLECTION
+             ============================================= -->
+        <section class="codex-section" id="collection">
+
+            <!-- Section Header -->
+            <div class="codex-header">
+                <span class="eyebrow" style="letter-spacing: 5px; color: var(--accent-color);">THE COLLECTION</span>
+                <h2 class="codex-section-title">Three Models.<br><em>Zero Compromises.</em></h2>
+            </div>
+
+            <!-- Pin Wrapper -->
+            <div class="codex-pin-wrapper">
+
+                <!-- Progress Indicator -->
+                <div class="codex-progress">
+                    <div class="codex-dot active" data-index="0"></div>
+                    <div class="codex-dot" data-index="1"></div>
+                    <div class="codex-dot" data-index="2"></div>
+                </div>
+
+                <!-- ── Chapter 1: Aquila ── -->
+                <div class="codex-chapter" id="codex-ch-0">
+                    <div class="codex-image-panel">
+                        <div class="codex-image-curtain">
+                            <img src="assets/aquila_bow.png" alt="Aquila – The Eagle" class="codex-img">
+                            <div class="codex-img-overlay"></div>
+                        </div>
+                        <div class="codex-vertical-line"></div>
+                    </div>
+                    <div class="codex-text-panel">
+                        <span class="codex-roman">I</span>
+                        <span class="codex-eyebrow">COMPACT RECURVE · 58"</span>
+                        <h3 class="codex-model-name cursive-font">Aquila</h3>
+                        <p class="codex-model-subtitle montserrat">— The Eagle</p>
+                        <p class="codex-model-desc montserrat">The Aquila symbolizes command and agility. Compact, fast, and fiercely elegant — designed for archers who value power and precision in equal measure.</p>
+                        <div class="codex-specs montserrat">
+                            <div class="codex-spec"><span class="spec-label">DRAW WEIGHT</span><span class="spec-value">35 – 70 lbs</span></div>
+                            <div class="codex-spec"><span class="spec-label">BRACE HEIGHT</span><span class="spec-value">7.5"</span></div>
+                            <div class="codex-spec"><span class="spec-label">WOOD</span><span class="spec-value">Figured Walnut</span></div>
+                            <div class="codex-spec"><span class="spec-label">ORIGIN</span><span class="spec-value">Texas, USA</span></div>
+                        </div>
+                        <a href="#build" class="codex-cta montserrat">RESERVE <span>→</span></a>
+                    </div>
+                </div>
+
+                <!-- ── Chapter 2: Praetorian ── -->
+                <div class="codex-chapter" id="codex-ch-1">
+                    <div class="codex-image-panel">
+                        <div class="codex-image-curtain">
+                            <img src="assets/praetorian_bow.png" alt="Praetorian" class="codex-img">
+                            <div class="codex-img-overlay"></div>
+                        </div>
+                        <div class="codex-vertical-line"></div>
+                    </div>
+                    <div class="codex-text-panel">
+                        <span class="codex-roman">II</span>
+                        <span class="codex-eyebrow">HYBRID LONGBOW · 58"</span>
+                        <h3 class="codex-model-name cursive-font">Praetorian</h3>
+                        <p class="codex-model-subtitle montserrat">— The Guard</p>
+                        <p class="codex-model-desc montserrat">The companion of choice. A hybrid longbow engineered for balance, silence, and smooth performance. It honors the disciplined protectors of Rome.</p>
+                        <div class="codex-specs montserrat">
+                            <div class="codex-spec"><span class="spec-label">DRAW WEIGHT</span><span class="spec-value">40 – 75 lbs</span></div>
+                            <div class="codex-spec"><span class="spec-label">BRACE HEIGHT</span><span class="spec-value">8.0"</span></div>
+                            <div class="codex-spec"><span class="spec-label">WOOD</span><span class="spec-value">Spalted Tamarind</span></div>
+                            <div class="codex-spec"><span class="spec-label">ORIGIN</span><span class="spec-value">Texas, USA</span></div>
+                        </div>
+                        <a href="#build" class="codex-cta montserrat">RESERVE <span>→</span></a>
+                    </div>
+                </div>
+
+                <!-- ── Chapter 3: Triarii (Coming Soon) ── -->
+                <div class="codex-chapter" id="codex-ch-2">
+                    <div class="codex-image-panel codex-classified">
+                        <div class="codex-image-curtain">
+                            <div class="codex-silhouette">
+                                <svg viewBox="0 0 200 500" class="bow-silhouette-svg" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                    <path d="M100 10 C60 80, 30 180, 30 250 C30 320, 60 420, 100 490" stroke="var(--accent-color)" stroke-width="3" stroke-linecap="round"/>
+                                    <path d="M100 10 C140 80, 170 180, 170 250 C170 320, 140 420, 100 490" stroke="rgba(209,177,122,0.3)" stroke-width="1.5" stroke-linecap="round" stroke-dasharray="6 4"/>
+                                    <line x1="100" y1="10" x2="100" y2="490" stroke="rgba(209,177,122,0.15)" stroke-width="1"/>
+                                </svg>
+                                <span class="classified-text montserrat">CLASSIFIED</span>
+                            </div>
+                            <div class="codex-img-overlay"></div>
+                        </div>
+                        <div class="codex-vertical-line"></div>
+                    </div>
+                    <div class="codex-text-panel">
+                        <span class="codex-roman classified-roman">III</span>
+                        <span class="codex-eyebrow">TAKEDOWN RECURVE · COMING SOON</span>
+                        <h3 class="codex-model-name cursive-font">Triarii</h3>
+                        <p class="codex-model-subtitle montserrat">— Rome's Last Line</p>
+                        <p class="codex-model-desc montserrat">The tactical genius of the triple battle line, reengineered for the modern archer. A high-performance three-piece takedown system currently in final stages of development.</p>
+                        <div class="codex-specs montserrat">
+                            <div class="codex-spec"><span class="spec-label">DRAW WEIGHT</span><span class="spec-value">TBD</span></div>
+                            <div class="codex-spec"><span class="spec-label">SYSTEM</span><span class="spec-value">3-Piece Takedown</span></div>
+                            <div class="codex-spec"><span class="spec-label">WOOD</span><span class="spec-value">Osage Orange</span></div>
+                            <div class="codex-spec"><span class="spec-label">STATUS</span><span class="spec-value">In Development</span></div>
+                        </div>
+                        <a href="#build" class="codex-cta codex-cta-reserved montserrat">SECURE RESERVATION <span>→</span></a>
+                    </div>
+                </div>
+
+            </div><!-- /codex-pin-wrapper -->
+        </section>
+    </main>
+
+    <script type="module" src="main.js"></script>
+</body>
+</html>
